@@ -29,8 +29,9 @@ td{
     padding:12px;
     border:1px solid #ddd;
     text-align:center;
+    width: 2px;
 }
 
 tr:nth-child(even){
-    background:#f9f9f9;
+    background:#baa5a5;
 }
